@@ -156,6 +156,7 @@ I will keep updating this repository as I solve more problems.
 | [1550-three-consecutive-odds](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1629-slowest-key](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1629-slowest-key) |
+| [1664-ways-to-make-a-fair-array](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1664-ways-to-make-a-fair-array) |
 | [1732-find-the-highest-altitude](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1732-find-the-highest-altitude) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -351,6 +352,7 @@ I will keep updating this repository as I solve more problems.
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [1664-ways-to-make-a-fair-array](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1664-ways-to-make-a-fair-array) |
 | [1732-find-the-highest-altitude](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
