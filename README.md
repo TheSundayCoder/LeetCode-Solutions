@@ -74,6 +74,7 @@ I will keep updating this repository as I solve more problems.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0338-counting-bits) |
@@ -108,6 +109,7 @@ I will keep updating this repository as I solve more problems.
 | [0004-median-of-two-sorted-arrays](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
@@ -232,6 +234,7 @@ I will keep updating this repository as I solve more problems.
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [2126-destroying-asteroids](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/2126-destroying-asteroids) |
