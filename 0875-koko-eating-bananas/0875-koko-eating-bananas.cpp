@@ -1,20 +1,28 @@
 class Solution {
 public:
-    int minEatingSpeed(vector<int>& piles, int h) {
-        int w=piles[0];
-        for(int i = 0 ; i < piles.size() ; i++){
-            w = max(w,piles[i]);
-        }
-        
-        int low = 1 , high = w ;int ans;
-        while(low<=high){
-           int  mid = (low+high)/2;long long sum = 0;
+bool checker(int mid , vector<int> &piles , int h){
+            long long hours = 0;
             for(int i = 0 ; i < piles.size() ; i++){
-                  sum += ceil(piles[i]/double(mid));
+                hours += ceil(piles[i]*1.0/mid);
             }
-            if(sum>h){low = mid+1;}
-            else if(sum<=h){high = mid-1;
-            ans = mid;}
+            return hours <= h;
+}
+    int minEatingSpeed(vector<int>& piles, int h) {
+       int low =1;
+       int high  = INT_MIN;
+        for(int i = 0 ; i < piles.size() ;i++){
+            high = max(high,piles[i]);
+        }
+        int ans = -1;
+        while(low<=high){
+           int  mid = (low+high)/2;
+           if(checker(mid,piles,h)){
+            ans=mid;
+            high = mid-1;
+           }
+           else{
+            low = mid+1;
+           }
             }
             return ans;
 
