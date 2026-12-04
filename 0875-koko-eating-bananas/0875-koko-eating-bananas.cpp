@@ -1,10 +1,14 @@
 class Solution {
 public:
     int minEatingSpeed(vector<int>& piles, int h) {
-        sort(piles.begin(),piles.end());
-        long long low = 1 , high = piles[piles.size()-1] ;long long ans;
+        int w=piles[0];
+        for(int i = 0 ; i < piles.size() ; i++){
+            w = max(w,piles[i]);
+        }
+        
+        int low = 1 , high = w ;int ans;
         while(low<=high){
-            long long mid = (low+high)/2;long long sum = 0;
+           int  mid = (low+high)/2;long long sum = 0;
             for(int i = 0 ; i < piles.size() ; i++){
                   sum += ceil(piles[i]/double(mid));
             }
