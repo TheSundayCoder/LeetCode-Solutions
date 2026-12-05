@@ -235,6 +235,7 @@ I will keep updating this repository as I solve more problems.
 | [3271-hash-divided-string](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3271-hash-divided-string) |
 | [3360-stone-removal-game](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -276,6 +277,7 @@ I will keep updating this repository as I solve more problems.
 | [2243-calculate-digit-sum-of-a-string](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3271-hash-divided-string](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3271-hash-divided-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Two Pointers
 |  |
@@ -432,6 +434,7 @@ I will keep updating this repository as I solve more problems.
 | [1021-remove-outermost-parentheses](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
