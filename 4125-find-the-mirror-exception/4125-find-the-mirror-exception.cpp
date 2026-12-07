@@ -1,7 +1,7 @@
 class Solution {
 public:
     int findMirrorException(vector<int>& nums) {
-        map<int ,int> a;
+        unordered_map<int ,int> a;
         for(int i = 0 ; i < nums.size(); i++){
              a[nums[i]]++;
         }
