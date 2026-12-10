@@ -1,15 +1,16 @@
 class Solution {
 public:
     bool isPowerOfTwo(int n) {
-        if(n<0){
-            return false;
-        }
-        else{
-            for(int i = 0 ; i <=30 ; i++){
-                if(pow(2,i)==n){
-                    return true;
-                }
+        int l = -31 , r = 32 ;
+        while(l<=r){
+            int mid = (l+r)/2;
+            if(pow(2,mid)>n){
+                r = mid-1;
             }
+            else if(pow(2,mid)<n){
+                l = mid+1;
+            }
+            else return true;
         }
         return false;
     }
