@@ -1,21 +1,18 @@
 class Solution {
 public:
     bool isSameAfterReversals(int num) {
-        int t = num;
-        int rev = 0;
-        while(t>0){
-            int r = t%10;
-            t/=10;
-            rev = rev*10+r;
+        int temp = num;
+        int rev1 = 0;
+        while(temp>0){
+            int r = temp%10;
+            temp /=10;
+            rev1 = rev1*10+r;
         }
-        while(rev>0){
-            int r = rev%10;
-            t = t*10+r;
-            rev /=10;
+        while(rev1>0){
+         int r = rev1%10;
+         rev1/=10;
+         temp = temp*10+r;
         }
-        if(t==num){
-            return true;
-        }
-        return false;
+        if(temp==num){return true;}return false;
     }
 };
