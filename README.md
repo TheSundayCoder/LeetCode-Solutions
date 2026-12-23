@@ -21,6 +21,7 @@ I will keep updating this repository as I solve more problems.
 | [0326-power-of-three](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0492-construct-the-rectangle](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0492-construct-the-rectangle) |
 | [0507-perfect-number](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
@@ -251,6 +252,7 @@ I will keep updating this repository as I solve more problems.
 | [0059-spiral-matrix-ii](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0495-teemo-attacking](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0495-teemo-attacking) |
 | [0657-robot-return-to-origin](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0657-robot-return-to-origin) |
 | [1929-concatenation-of-array](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
@@ -285,6 +287,7 @@ I will keep updating this repository as I solve more problems.
 | [0387-first-unique-character-in-a-string](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0520-detect-capital](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0657-robot-return-to-origin](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/0657-robot-return-to-origin) |
