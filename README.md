@@ -202,6 +202,7 @@ I will keep updating this repository as I solve more problems.
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3895-count-digit-appearances](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3895-count-digit-appearances) |
@@ -232,6 +233,7 @@ I will keep updating this repository as I solve more problems.
 | [3005-count-elements-with-maximum-frequency](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3842-toggle-light-bulbs](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3945-digit-frequency-score) |
 ## Bit Manipulation
 |  |
@@ -265,6 +267,7 @@ I will keep updating this repository as I solve more problems.
 | [3360-stone-removal-game](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -385,6 +388,7 @@ I will keep updating this repository as I solve more problems.
 | [3536-maximum-product-of-two-digits](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
