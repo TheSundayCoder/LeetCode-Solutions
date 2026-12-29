@@ -53,6 +53,7 @@ I will keep updating this repository as I solve more problems.
 | [3536-maximum-product-of-two-digits](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
@@ -269,6 +270,7 @@ I will keep updating this repository as I solve more problems.
 | [3360-stone-removal-game](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3842-toggle-light-bulbs](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
