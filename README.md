@@ -210,6 +210,7 @@ I will keep updating this repository as I solve more problems.
 | [3876-construct-uniform-parity-array-ii](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3895-count-digit-appearances](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
+| [3925-concatenate-array-with-reverse](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Hash Table
 |  |
@@ -275,6 +276,7 @@ I will keep updating this repository as I solve more problems.
 | [3726-remove-zeros-in-decimal-representation](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3842-toggle-light-bulbs](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
+| [3925-concatenate-array-with-reverse](https://github.com/TheSundayCoder/LeetCode-Solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Greedy
 |  |
 | ------- |
