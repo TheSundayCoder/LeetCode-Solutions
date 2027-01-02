@@ -1,17 +1,16 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        int a[10]={0};
-        for(int i = 0 ; i < s.length() ; i++){
-            if(s[i]<='9'&&s[i]>='0'){
-                a[s[i]-48]++;
+          vector<int> q;
+          for(int i = 0 ; i < s.length() ; i++){
+            if(s[i]>=48 && s[i]<58){
+                q.push_back(s[i]-48);
             }
-        }
-        int p = false;
-        for(int i = 9 ; i >=0 ; i--){
-            if(p && a[i]!=0){return i;}
-            if(a[i]!=0){p=true;}
-        }
-        return -1;
+          }
+          sort(q.begin() , q.end());
+          for(int i = q.size()-2 ; i >=0 ; i--){
+            if(q[i]!= q[i+1]){return q[i];}
+          }
+          return -1;
     }
 };
